@@ -1,0 +1,6 @@
+{
+  "name": "NBA Manager AI Simulator",
+  "description": "An interactive NBA simulation game where players act as GMs, coaches, or spectators. Follow real-time Hupu-style text broadcasts with live AI commentary and dynamic tactical insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
